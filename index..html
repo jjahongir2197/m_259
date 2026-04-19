@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Search</h2>
+
+<form method="POST">
+    <input type="text" name="key" placeholder="Search name">
+    <button>Search</button>
+</form>
+
+<ul>
+{% for r in result %}
+    <li>{{ r }}</li>
+{% endfor %}
+</ul>
+
+</body>
+</html>
